@@ -57,7 +57,7 @@ int main() {
 	float Width_Window = 600.0f;
 	float Height_Window = 800.0f;
 
-	system("color 3");
+	system("color 5");
 	glfwInit();
 	glfwInitHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
 	glfwInitHint(GLFW_CONTEXT_VERSION_MINOR, 3);
@@ -314,7 +314,7 @@ int main() {
 
 		//------------------------------------------------------------------//
 
-		bool bateu =colide(birdX, birdY, birdHit, birdHit, pipeposition, position, pipeHW, pipeHH) ||colide(birdX, birdY, birdHit, birdHit, pipeposition, positionup, pipeHW, pipeHH) ||colide(birdX, birdY, birdHit, birdHit, pipeposition2, position2, pipeHW, pipeHH) ||colide(birdX, birdY, birdHit, birdHit, pipeposition2, positionup2, pipeHW, pipeHH);
+		bool bateu =colide(birdX, birdY, birdHit, birdHit, pipeposition, position, pipeHW, pipeHH) || colide(birdX, birdY, birdHit, birdHit, pipeposition, positionup, pipeHW, pipeHH) ||colide(birdX, birdY, birdHit, birdHit, pipeposition2, position2, pipeHW, pipeHH) ||colide(birdX, birdY, birdHit, birdHit, pipeposition2, positionup2, pipeHW, pipeHH);
 		if (bateu) {
 			resetGame();
 		}
